@@ -1,0 +1,25 @@
+[
+  {
+    "slug": "karlsruhe",
+    "city": {
+      "id": "r62518",
+      "name": "Karlsruhe",
+      "searchNames": [
+        "Karlsruhe"
+      ],
+      "bbox": [
+        48.9404481,
+        8.2774334,
+        49.0912838,
+        8.5417299
+      ],
+      "center": {
+        "lat": 49.0068705,
+        "lon": 8.4034195
+      }
+    },
+    "builtAt": 1797110694399,
+    "count": 68,
+    "mapBytes": 16608342
+  }
+]
